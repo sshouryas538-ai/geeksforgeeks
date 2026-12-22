@@ -1,0 +1,7 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/arithmetic-number2815/1?source=explore">Arithmetic Number</a></h2><h3>Difficulty Level : Difficulty: Easy</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given three integers <strong>a</strong>, <strong>b</strong>, and <strong>c</strong>, where a is the first term and c is the common difference of an arithmetic sequence, find whether b exists in the sequence or not.</span></p><p><strong><span style="font-size: 18px;">Examples:</span></strong></p><pre><span style="font-size: 18px;"><strong>Input:</strong> a = 1, b = 3, c = 2
+<strong>Output:</strong> true
+<strong>Explanation:</strong> 3 is the second term of the sequence starting with 1 and having a common difference 2.</span></pre><pre><span style="font-size: 18px;"><strong>Input:</strong> a = 1, b = 2, c = 3
+<strong>Output:</strong> false
+<strong>Explanation:</strong> 2 is not present in the sequence.<br></span></pre><pre><span style="font-size: 18px;"><strong>Input:</strong> a = 1, b = 2, c = 4
+<strong>Output:</strong> false
+<strong>Explanation:</strong> 2 is not present in the sequence.</span></pre></div><p><span style=font-size:18px><strong>Company Tags : </strong><br><code>FactSet</code>&nbsp;<br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
