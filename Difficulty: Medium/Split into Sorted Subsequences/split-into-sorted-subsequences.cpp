@@ -1,14 +1,21 @@
-class Solution {
-  public:
-    int minDecreasingSub(vector<int>& arr) {
-        vector<int> tails;
-        for (int x : arr) {
-            auto it = upper_bound(tails.begin(), tails.end(), x);
-            if (it == tails.end())
-                tails.push_back(x);
-            else
-                *it = x;
+class Solution{
+    public:
+    
+int minDecreasingSub(vector<int>& arr) {
+    multiset<int> st;
+
+    for (int x : arr) {
+        auto it = st.upper_bound(x);
+
+        if (it == st.end()) {
+            st.insert(x);
         }
-        return tails.size();
+        else {
+            st.erase(it);
+            st.insert(x);
+        }
     }
+
+    return st.size();
+}
 };
